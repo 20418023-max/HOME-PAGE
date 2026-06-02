@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+    <title>HOME PAGE</title>
+    <link rel="icon" href="HOME.svg" type="image/svg+xml">
+  <style>
+    body { margin: 0; overflow: hidden; background: #87CEEB; } /* 空の色 */
+    canvas { display: block; } /* カーソルを自作するから消す */
+ 
+  </style>
+</head>
+<body>
+       <p>
+      <a href="キューブバッテリー.html"target="_blank"style="position: absolute; left: 100px; top: 50px; z-index: 10;">
+          <img src="アイコン.svg"widgt="800"alt="キューブバッテリー"></a>
+      </p>
+     <p>
+      <a href="ロケットGO!!.html"target="_blank"style="position: absolute; left: 1000px; top: 50px; z-index: 10;">
+          <img src="機体.svg"widgt="800"alt="ロケットGO!!"></a>
+      </p>
+  <canvas id="cvs"></canvas>
+
+  <script>
+const canvas = document.getElementById("cvs");
+const ctx = canvas.getContext("2d");
+
+
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+    
+function update() {
+    
+
+}
+
+function draw() {
+
+//背景リセット
+ctx.fillStyle = "#87CEEB";
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+ctx.font="bold 30px sans-serif"
+ctx.fillStyle="black"
+ctx.fillText("使えません",50,180)
+ctx.fillText("使えます",970,220)
+}
+draw();
+
+  </script>
+</body>
+</html>
